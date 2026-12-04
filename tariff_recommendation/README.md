@@ -18,8 +18,10 @@
 
 ## Задача
 
-Нужно научиться определять рыночную стоимость объектов недвижимости. Задача — установить параметры для этого. Это позволит построить автоматизированную систему: она отследит аномалии и мошенническую деятельность.  
+Нужно построить модель для задачи классификации, которая выберет подходящий тариф. 
+Построить модель с максимально большим значением accuracy, больше 0.75. Проверить accuracy на тестовой выборке.
+  
 
 ## Используемые библиотеки
-*pandas, numpy, matplotlib.pyplot*
+*pandas, sklearn.ensemble (RandomForestRegressor), sklearn.model_selection (train_test_split), sklearn.metrics (mean_squared_error), sklearn.tree (DecisionTreeRegressor), sklearn.linear_model (LinearRegression), sklearn.ensemble (RandomForestClassifier), sklearn.linear_model (LogisticRegression), sklearn.tree (DecisionTreeClassifier), sklearn.metrics (accuracy_score), sklearn.dummy (DummyClassifier)*
 
